@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Варіант 15 — Flexbox</title>
+    <link rel="stylesheet" href="style-flex.css">
+</head>
+<body>
+    <!-- Контейнер основного макету -->
+    <div class="container">
+        <!-- Ліва колонка -->
+        <div class="left-column">
+            <div class="block block-1">
+                <h2>Культура та Традиції</h2>
+                <p>Цей блок присвячений історичному спадку та культурним цінностям нашого народу.</p>
+            </div>
+            <div class="block block-4">
+                <h2>Сучасність</h2>
+                <p>Наше життя сьогодні — це поєднання старого та нового, традиційного та інноваційного.</p>
+            </div>
+        </div>
+
+        <!-- Центральна колонка -->
+        <div class="main-column">
+            <div class="header-block">
+                <h1>X: "Думай Глобально, Дій Локально"</h1>
+            </div>
+            <div class="block block-3">
+                <h2>Центральний контент</h2>
+                <p>Тут може бути основний текст, новини, статті або будь-який інший контент. Цей блок займає найбільшу частину простору.</p>
+                <img src="placeholder.jpg" alt="Зображення" width="100%">
+            </div>
+            <div class="footer-block">
+                <h1>Y: "Будуймо Майбутнє Разом!"</h1>
+            </div>
+        </div>
+
+        <!-- Права колонка -->
+        <div class="right-column">
+            <div class="block block-2">
+                <h2>Блок 2</h2>
+                <p>Це додатковий контент, який може містити рекламу, новини або корисну інформацію.</p>
+            </div>
+            <div class="block block-5">
+                <h2>Блок 5</h2>
+                <p>Ще один блок для допоміжної інформації. Наприклад, контакти, соцмережі, карта сайту.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Меню переключення версій -->
+    <nav class="menu">
+        <ul>
+            <li><a href="index.html">Desktop (Flexbox)</a></li>
+            <li><a href="index-mobile.html">Mobile</a></li>
+            <li><a href="index-email.html">Email</a></li>
+        </ul>
+    </nav>
+
+    <!-- Кнопки для практикуму №4 (JavaScript) -->
+    <div class="js-controls">
+        <button onclick="swapTexts()">Поміняти місцями блоки 1 і 2</button>
+        <button onclick="processNaturalNumber()">Обчислити дільники числа</button>
+        <button onclick="createDemoList()">Створити список (демо)</button>
+    </div>
+
+    <!-- Підключення JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
